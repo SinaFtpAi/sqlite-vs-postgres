@@ -390,7 +390,7 @@ class ChartBase(ABC):
         Each entry is (x, y, name, value) in figure pixels, with (x, y) at the last point. The name
         sits above the point and the value below it. Labels that would overlap are pushed apart: the
         lower one moves down, and when the lowest would reach floor_px, the stack moves up from the
-        bottom instead. floor_px is the lowest edge the labels may reach, the top of the footer.
+        bottom instead. floor_px is the lowest edge the labels may reach, the x axis line.
         """
         marks = self._settings.marks
         fonts = self._settings.fonts
@@ -576,19 +576,15 @@ class LineChart(ChartBase):
             x_px, y_px = self._display(ax, xs[-1], ys[-1])
             value = self._formatter.label(self._model.unit, ys[-1])
             ends.append((x_px, y_px, series.label, value))
-        self._direct_labels(ends, self._footer_top_px())
+        self._direct_labels(ends, self._axis_floor_px())
 
-    def _footer_top_px(self) -> float:
-        """Returns the height of the top of the footer line, in figure pixels.
+    def _axis_floor_px(self) -> float:
+        """Returns the lowest edge a direct label may reach, in figure pixels.
 
-        Direct labels may hang below the plot, to the right of the tick labels, but not into the
-        footer.
+        The labels stay above the x axis line, with the usual value gap, so they never reach the
+        tick labels that hang below it.
         """
-        footer = self._settings.footer
-        line = (
-            self._theme.pixels(self._settings.fonts.footer_pt) * self._settings.marks.line_spacing
-        )
-        return footer.bottom_in * self._dpi + line
+        return self._settings.axes.plot_bottom_in * self._dpi + self._settings.marks.value_gap_px
 
     def _draw_spread(self, ax: Axes, xs: list[float], series: ChartSeries, color: str) -> None:
         """Draws the min to max bar of each point, with caps at both ends."""

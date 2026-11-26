@@ -1780,7 +1780,7 @@ z
   </g>
   <g id="text_17">
    <!-- PostgreSQL, TCP -->
-   <g style="fill: #52514e" transform="translate(448.2 306.148019) scale(0.11 -0.11)">
+   <g style="fill: #52514e" transform="translate(448.2 289.197422) scale(0.11 -0.11)">
     <use xlink:href="#DejaVuSans-33"/>
     <use xlink:href="#DejaVuSans-52" transform="translate(56.734375 0)"/>
     <use xlink:href="#DejaVuSans-56" transform="translate(117.921875 0)"/>
@@ -1800,7 +1800,7 @@ z
   </g>
   <g id="text_18">
    <!-- 7.7k -->
-   <g style="fill: #52514e" transform="translate(448.2 316.389035) scale(0.1 -0.1)">
+   <g style="fill: #52514e" transform="translate(448.2 299.438437) scale(0.1 -0.1)">
     <defs>
      <path id="DejaVuSans-1a" d="M 525 4666 
 L 3525 4666 
@@ -1821,7 +1821,7 @@ z
   </g>
   <g id="text_19">
    <!-- SQLite, FULL sync -->
-   <g style="fill: #52514e" transform="translate(448.2 334.228019) scale(0.11 -0.11)">
+   <g style="fill: #52514e" transform="translate(448.2 317.277422) scale(0.11 -0.11)">
     <use xlink:href="#DejaVuSans-36"/>
     <use xlink:href="#DejaVuSans-34" transform="translate(63.484375 0)"/>
     <use xlink:href="#DejaVuSans-2f" transform="translate(142.203125 0)"/>
@@ -1843,7 +1843,7 @@ z
   </g>
   <g id="text_20">
    <!-- 1.1k -->
-   <g style="fill: #52514e" transform="translate(448.2 344.469035) scale(0.1 -0.1)">
+   <g style="fill: #52514e" transform="translate(448.2 327.518438) scale(0.1 -0.1)">
     <use xlink:href="#DejaVuSans-14"/>
     <use xlink:href="#DejaVuSans-11" transform="translate(63.625 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(95.40625 0)"/>
